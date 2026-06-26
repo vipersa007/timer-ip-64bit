@@ -1,0 +1,11 @@
+reg_init_chk
+reg_rw_chk
+reg_reserved_chk
+apb_protocol_chk
+apb_multiple_access
+reg_byte_access
+cnt_ctrl_chk
+apb_pslverr_chk
+cnt_halt_chk
+interrupt_chk
+cnt_counting_chk

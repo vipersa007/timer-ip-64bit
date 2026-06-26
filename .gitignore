@@ -1,0 +1,23 @@
+# Editor backup files
+*~
+*.un~
+*.swp
+*.swo
+
+# Questa / ModelSim output
+sim/work/
+sim/log/
+sim/coverage/
+sim/*.log
+sim/*.ucdb
+sim/*.udcb
+sim/*.wlf
+sim/*.ini
+sim/vsim.dbg
+sim/transcript
+sim/report.txt
+sim/run_test.v
+sim/etch*
+
+# Icarus output
+sim/iv_build/

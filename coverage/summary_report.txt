@@ -1,0 +1,78 @@
+Coverage Report Summary Data by instance
+
+=================================================================================
+=== Instance: /test_bench/dut/u_apb_slave
+=== Design Unit: work.apb_slave
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Branches                         3         3         0   100.00%
+    Expressions                     10        10         0   100.00%
+    Statements                       9         9         0   100.00%
+    Toggles                          6         6         0   100.00%
+
+=================================================================================
+=== Instance: /test_bench/dut/u_register
+=== Design Unit: work.register
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Branches                        41        41         0   100.00%
+    Expressions                     25        25         0   100.00%
+    Statements                      60        60         0   100.00%
+    Toggles                        598       598         0   100.00%
+
+=================================================================================
+=== Instance: /test_bench/dut/u_counter_control
+=== Design Unit: work.counter_control
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Branches                        14        14         0   100.00%
+    Expressions                     11        11         0   100.00%
+    Statements                      12        12         0   100.00%
+    Toggles                         40        40         0   100.00%
+
+=================================================================================
+=== Instance: /test_bench/dut/u_counter
+=== Design Unit: work.counter
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Branches                         5         5         0   100.00%
+    Statements                       6         6         0   100.00%
+    Toggles                        128       128         0   100.00%
+
+=================================================================================
+=== Instance: /test_bench/dut/u_interrupt
+=== Design Unit: work.interrupt
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Branches                         4         4         0   100.00%
+    Expressions                      3         3         0   100.00%
+    Statements                       6         6         0   100.00%
+    Toggles                          4         4         0   100.00%
+
+=================================================================================
+=== Instance: /test_bench/dut
+=== Design Unit: work.timer_top
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Toggles                        418       418         0   100.00%
+
+=================================================================================
+=== Instance: /test_bench
+=== Design Unit: work.test_bench
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Branches                        26        19         7    73.07%
+    Conditions                      12         5         7    41.66%
+    Statements                     283       271        12    95.75%
+    Toggles                        434       189       245    43.54%
+
+
+Total Coverage By Instance (filtered view): 83.17%
+
