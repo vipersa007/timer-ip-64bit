@@ -113,6 +113,7 @@ csh report.csh                     # pass/fail table
 
 Nguyen Hai Dang
 
+- Electronics and Telecommunication — HCMUS
 - Email: [dangkt2000@gmail.com](mailto:dangkt2000@gmail.com)
 - LinkedIn: [linkedin.com/in/vipersa](https://www.linkedin.com/in/vipersa/)
 - GitHub: [@vipersa007](https://github.com/vipersa007)
