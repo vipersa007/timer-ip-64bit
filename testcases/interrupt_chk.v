@@ -8,7 +8,7 @@ begin
 		"interrupt: write TCMP1");
 	apb_read_check(TCMP0_ADDR, 32'h0000_0010, 1'b0,
 		"interrupt: tcmp0 readback");
-	apb_read_check(TCMP0_ADDR, 32'h0000_0010, 1'b0,
+	apb_read_check(TCMP1_ADDR, 32'h0000_0000, 1'b0,
 		"interrupt: tcmp1 readback");
 	$display("=============================================");
 	
